@@ -52,7 +52,7 @@ Lux3D is the input: it turns a phone photo of the real sleeping place into a GLB
 the net is draped over *your* bed, crib or floor mattress (with its headboard, rails or the mat it sits on), and the
 scene in the demo is the user's own room rather than a generic box. Workflow:
 1. Photograph the bed / mattress / crib (whole object in frame, even light).
-2. In [Lux3D](https://3d.aholo.ai/lux3d/home) generate the model and download **GLB**.
+2. In [Lux3D](https://lux3d.aholo.ai/) generate the model and download **GLB**.
 3. Drop the GLB on the 3D view (or put it in `assets/models/` and list it in `manifest.json`).
 4. Type the real mattress length, width and top height in cm so the model and the gap check use real sizes.
 
@@ -167,4 +167,4 @@ Foot-based mattress presets (6 × 6, 6 × 4½, 6 × 3½ ft) are common market si
 - Live demo: https://mzee04.github.io/nogapnight/
 - Source: https://github.com/Mzee04/nogapnight
 - Demo video: [YouTube / video URL]
-- Aholo Lux3D: https://3d.aholo.ai/lux3d/home
+- Aholo Lux3D: https://lux3d.aholo.ai/
